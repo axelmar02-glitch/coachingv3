@@ -1,0 +1,31 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #FAF9F6;
+  --bg2: #F2F0EB;
+  --bg3: #E8E5DC;
+  --sidebar: #FFFFFF;
+  --card: #FFFFFF;
+  --ink: #1A1814;
+  --ink2: #3D3A34;
+  --ink3: #7A7570;
+  --accent: #B8915A;
+  --accent2: #D4A96A;
+  --accentLight: #F5EDD9;
+  --border: #E0DDD4;
+  --border2: #C8C4B8;
+  --success: #4A7C59;
+  --danger: #8B3A3A;
+  --barCals: #1A1814;
+  --barProtein: #B8915A;
+  --barCarbs: #7A9E7E;
+  --barFat: #B07A7A;
+}
+
+html, body { height: 100%; font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--ink); font-size: 14px; -webkit-font-smoothing: antialiased; transition: background 0.2s, color 0.2s; }
+input, select, button, textarea { font-family: 'DM Sans', sans-serif; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+.serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+* { transition: background-color 0.15s, border-color 0.15s, color 0.15s; }
